@@ -61,22 +61,10 @@ section.block + section.block { padding-top: 0; }
 .cta-note strong { color: var(--ink); }
 .small { color: var(--ink-soft); font-size: 14px; margin-top: 18px; }
 
-/* Stand-in until launch day: replaced by Apple's own badge artwork. */
-.store {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  background: #000;
-  color: #fff;
-  border: 1px solid #a6a6a6;
-  border-radius: 10px;
-  padding: 7px 16px 7px 12px;
-  text-decoration: none;
-  line-height: 1.1;
-}
-.store svg { width: 24px; height: 24px; fill: #fff; }
-.store small { display: block; font-size: 11px; }
-.store b { font-size: 20px; font-weight: 600; letter-spacing: -.01em; }
+/* Apple's badge artwork as supplied, unmodified (Apple's App Store marketing guidelines);
+   48 px tall, above their 40 px minimum. */
+.store { display: inline-block; line-height: 0; }
+.store img { display: block; height: 48px; width: auto; }
 
 /* Phones: plain screenshots in a CSS frame */
 .phone {
