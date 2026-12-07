@@ -191,7 +191,7 @@ section.block + section.block { padding-top: 0; }
 
 /* Closing */
 .closing { text-align: center; padding: 40px 0 110px; }
-.closing img { width: 96px; height: 96px; border-radius: 22px; box-shadow: var(--shadow); }
+.closing .wrap > img { width: 96px; height: 96px; border-radius: 22px; box-shadow: var(--shadow); }
 .closing h2 { font-size: clamp(32px, 4.6vw, 50px); letter-spacing: -.01em; margin: 26px 0 10px; }
 .closing p { color: var(--ink-soft); }
 .closing .cta-row { justify-content: center; margin-top: 24px; }
